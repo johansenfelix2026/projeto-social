@@ -1,0 +1,49 @@
+@charset "UTH-8";
+
+* {
+
+    margin: 0px;
+    padding: 0px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+html, body{
+
+    height:100vh;
+    width: 100vh;
+    
+}
+
+body{
+
+    background: url(../imagens/fundo-madeira.jpg) no-repeat  top  center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+main{
+    /*position: relative;
+    height: 100vh;   */ 
+
+   
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* Centraliza na horizontal */
+    align-items: center;     /* Centraliza na vertical */
+
+    
+}
+section#telefone{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 627px;
+    width: 311px;
+    
+    background: url(../imagens/frame-iphone.png) no-repeat;
+    
+    
+
+
+}
