@@ -60,6 +60,7 @@ iframe#tela{
     height: 471px;
 }
 section#redes-sociais{
+    padding: 155px 25px;
 
     text-align: right;
 }
@@ -69,5 +70,19 @@ section#redes-sociais img {
     width: 50px;
 margin: 5px;
 border-radius: 50%;
-box-shadow: 2px 2px 5px black;
+box-shadow: 2px 2px 2px rgb(0, 0, 0);
+box-sizing: border-box;
+}
+
+section#redes-sociais img:hover {
+    
+
+border: 2px solid rgb(59, 252, 0);
+transform: translate(-3px, -3px);
+/* box-shadow: horizontal | vertical | desfoque (blur) | propagação | cor; */
+box-shadow:2px 2px 15px 5px rgb(0, 255, 0);
+transition: transform 0.2s, box-shadow 0.3s, border 0.5s;
+opacity: 75%;
+
+
 }
