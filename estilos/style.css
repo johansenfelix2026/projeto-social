@@ -22,14 +22,14 @@ body{
 }
 
 main{
-    /*position: relative;
-    height: 100vh;   */ 
+    position: relative;
+    height: 100vh;    
 
    
-    height: 100vh;
+    /*height: 100vh;
     display: flex;
     justify-content: center; /* Centraliza na horizontal */
-    align-items: center;     /* Centraliza na vertical */
+    /*align-items: center;     /* Centraliza na vertical */
 
     
 }
@@ -58,4 +58,16 @@ iframe#tela{
     left: 22px;
     width: 267px;
     height: 471px;
+}
+section#redes-sociais{
+
+    text-align: right;
+}
+
+section#redes-sociais img {
+
+    width: 50px;
+margin: 5px;
+border-radius: 50%;
+box-shadow: 2px 2px 5px black;
 }
